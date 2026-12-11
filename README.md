@@ -15,7 +15,7 @@ Built as **Day 2** of a 7-day Python software engineering sprint focused on resi
 ## Project Structure
 
 ```text
-py-day2-api-poller/
+py-api-poller/
 ├── data/
 │   └── sample_config.json         # Sample JSON endpoint configuration (Open-Meteo API)
 ├── src/
@@ -39,7 +39,7 @@ py-day2-api-poller/
 ### 1. Clone & Set Up Virtual Environment
 
 ```bash
-git clone https://github.com/<your-username>/py-day2-api-poller.git
+git clone https://github.com/<your-username>/py-api-poller.git
 cd py-day2-api-poller
 
 python3 -m venv .venv
