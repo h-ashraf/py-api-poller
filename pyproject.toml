@@ -1,0 +1,9 @@
+[project]
+name = "py-day2-api-poller"
+version = "0.1.0"
+description = "Rate-limited HTTP JSON API poller with exponential backoff and SQLite TTL caching."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

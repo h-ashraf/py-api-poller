@@ -1,0 +1,9 @@
+{
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=53.48&longitude=-2.24&current_weather=true",
+    "cache_ttl_seconds": 120,
+    "min_interval_seconds": 1.0,
+    "max_retries": 3,
+    "backoff_base_seconds": 0.5,
+    "timeout_seconds": 10.0,
+    "db_path": "data/api_cache.db"
+}
